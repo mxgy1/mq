@@ -1,0 +1,18 @@
+{
+  "name": "couple-quiz-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "同频事务所 · 情侣默契测试在线双人版",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test test/room.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
